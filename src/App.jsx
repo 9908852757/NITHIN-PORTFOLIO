@@ -20,7 +20,6 @@ const whatsappUrl =
 
 const roles = [
   {
-    number: "01",
     company: "Cetus Automotives by BAB Group",
     role: "Client Experience Manager",
     period: "Jan 2026 - Present",
@@ -35,7 +34,6 @@ const roles = [
     ]
   },
   {
-    number: "02",
     company: "Gogaga Holidays Pvt Ltd",
     role: "Assistant Manager",
     period: "Dec 2024 - Jan 2026",
@@ -50,7 +48,6 @@ const roles = [
     ]
   },
   {
-    number: "03",
     company: "VFS Global Pvt Ltd",
     role: "Senior Officer - Operations",
     period: "Jul 2022 - Nov 2024",
@@ -65,7 +62,6 @@ const roles = [
     ]
   },
   {
-    number: "04",
     company: "SpiceJet Pvt Ltd",
     role: "Customer Service Executive",
     period: "Jan 2022 - Jun 2022",
@@ -330,7 +326,6 @@ function Experience() {
             style={{ "--stack-index": index, "--reveal-delay": `${index * 70}ms` }}
           >
             <div className="experience-copy">
-              <span className="panel-number">{item.number}</span>
               <p className="experience-period">{item.period} / {item.location}</p>
               <h3>{item.role}</h3>
               <strong>{item.company}</strong>
