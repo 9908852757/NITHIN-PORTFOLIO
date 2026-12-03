@@ -12,8 +12,7 @@ import {
   MapPin,
   MessageCircle,
   Phone,
-  Sparkles,
-  UserRound
+  Sparkles
 } from "lucide-react";
 
 const whatsappUrl =
@@ -193,19 +192,6 @@ function useInteractiveMotion() {
       tiltCleanups.forEach((cleanup) => cleanup());
     };
   }, []);
-}
-
-function LoadingScreen() {
-  const [visible, setVisible] = useState(true);
-  useEffect(() => {
-    const timer = setTimeout(() => setVisible(false), 1650);
-    return () => clearTimeout(timer);
-  }, []);
-  return <div className={visible ? "loader" : "loader is-finished"} aria-hidden="true">
-    <div className="loader-mark"><span>NR</span></div>
-    <p>Building better experiences</p>
-    <div className="loader-line"><span /></div>
-  </div>;
 }
 
 function ScrollProgress() {
@@ -445,9 +431,9 @@ function Contact() {
 function MobileNavigation() {
   return <nav className="mobile-navigation" aria-label="Mobile navigation">
     <a href="#home"><Home size={18} /><span>Home</span></a>
-    <a href="#about"><UserRound size={18} /><span>About</span></a>
-    <a href="#experience"><BriefcaseBusiness size={18} /><span>Work</span></a>
+    <a href="#experience"><BriefcaseBusiness size={18} /><span>Experience</span></a>
     <a href="#impact"><BarChart3 size={18} /><span>Impact</span></a>
+    <a href="#contact"><Mail size={18} /><span>Contact</span></a>
   </nav>;
 }
 
@@ -455,7 +441,6 @@ function App() {
   useReveal();
   useInteractiveMotion();
   return <>
-    <LoadingScreen />
     <div className="cursor-light" aria-hidden="true" />
     <ScrollProgress />
     <Header />
